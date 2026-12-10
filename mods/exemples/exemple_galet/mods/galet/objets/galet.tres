@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DefinitionObjet" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://objets/definition_objet.gd" id="1"]
+[ext_resource type="PackedScene" path="res://mods/galet/modeles/galet.tscn" id="modele"]
+
+[resource]
+script = ExtResource("1")
+identifiant = &"galet"
+nom = "Galet porte-bonheur"
+taille_pile = 20
+couleur = Color(0.42, 0.62, 0.72, 1)
+modele_icone = ExtResource("modele")
+point_de_vue = Vector3(0.5, 0.9, 1)

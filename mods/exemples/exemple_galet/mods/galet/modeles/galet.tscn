@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="matiere"]
+albedo_color = Color(0.42, 0.62, 0.72, 1)
+roughness = 0.35
+
+[sub_resource type="SphereMesh" id="forme"]
+material = SubResource("matiere")
+radius = 0.12
+height = 0.24
+
+[node name="Galet" type="Node3D"]
+
+[node name="Pierre" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.45, 0, 0, 0, 0.8, 0, 0.06, 0)
+mesh = SubResource("forme")

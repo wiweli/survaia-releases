@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DefinitionFenetre" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://interface/fenetres/definition_fenetre.gd" id="1"]
+[ext_resource type="PackedScene" path="res://mods/galet/fenetres/carnet.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+identifiant = &"carnet_galet"
+onglet = "Galets"
+titre = "Carnet des galets"
+accroche = "Exemple de fenêtre ajoutée par un mod."
+rang = 65
+touche = 74
+contenu = ExtResource("2")

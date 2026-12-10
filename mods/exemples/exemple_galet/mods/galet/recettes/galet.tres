@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Recette" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://systemes/fabrication/recette.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+identifiant = &"galet"
+atelier = &"main"
+ingredients = {&"pierre": 2}
